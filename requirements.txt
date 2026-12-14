@@ -1,0 +1,7 @@
+mysql-connector-python
+python-dotenv
+Pillow
+bcrypt
+pandas
+scikit-learn
+matplotlib

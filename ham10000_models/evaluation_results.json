@@ -1,0 +1,315 @@
+{
+  "dataset": "HAM10000",
+  "num_classes": 7,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "train_size": 7009,
+  "val_size": 1503,
+  "test_size": 1503,
+  "device": "cpu",
+  "timestamp": "2026-08-14T00:09:17.418143",
+  "cnn": {
+    "val_accuracy": 0.8376580172987359,
+    "test": {
+      "split": "CNN Test Set",
+      "accuracy": 0.8343313373253493,
+      "precision_macro": 0.7898331782065506,
+      "recall_macro": 0.6483173325380814,
+      "f1_macro": 0.6728954316693327
+    },
+    "model_path": "D:\\skin disease final year\\skin_disease_classifier hybrid model\\ham10000_models\\cnn\\best_model.pth",
+    "epochs": 3,
+    "training_time_min": 25.2
+  },
+  "vit": {
+    "val_accuracy": 0.8782435129740519,
+    "test": {
+      "split": "ViT Test Set",
+      "accuracy": 0.872255489021956,
+      "precision_macro": 0.8095107033027283,
+      "recall_macro": 0.7770306116533573,
+      "f1_macro": 0.7900086210695545,
+      "classification_report": {
+        "akiec": {
+          "precision": 0.6666666666666666,
+          "recall": 0.7755102040816326,
+          "f1-score": 0.7169811320754716,
+          "support": 49.0
+        },
+        "bcc": {
+          "precision": 0.7710843373493976,
+          "recall": 0.8311688311688312,
+          "f1-score": 0.8,
+          "support": 77.0
+        },
+        "bkl": {
+          "precision": 0.7467532467532467,
+          "recall": 0.696969696969697,
+          "f1-score": 0.7210031347962382,
+          "support": 165.0
+        },
+        "df": {
+          "precision": 0.8571428571428571,
+          "recall": 0.7058823529411765,
+          "f1-score": 0.7741935483870968,
+          "support": 17.0
+        },
+        "mel": {
+          "precision": 0.75,
+          "recall": 0.6107784431137725,
+          "f1-score": 0.6732673267326733,
+          "support": 167.0
+        },
+        "nv": {
+          "precision": 0.9249278152069298,
+          "recall": 0.9552683896620279,
+          "f1-score": 0.9398533007334964,
+          "support": 1006.0
+        },
+        "vasc": {
+          "precision": 0.95,
+          "recall": 0.8636363636363636,
+          "f1-score": 0.9047619047619048,
+          "support": 22.0
+        },
+        "accuracy": 0.872255489021956,
+        "macro avg": {
+          "precision": 0.8095107033027283,
+          "recall": 0.7770306116533573,
+          "f1-score": 0.7900086210695545,
+          "support": 1503.0
+        },
+        "weighted avg": {
+          "precision": 0.869230377263111,
+          "recall": 0.872255489021956,
+          "f1-score": 0.8693890279725041,
+          "support": 1503.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          38,
+          5,
+          2,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          64,
+          4,
+          0,
+          4,
+          4,
+          0
+        ],
+        [
+          9,
+          6,
+          115,
+          0,
+          8,
+          27,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          12,
+          0,
+          1,
+          0
+        ],
+        [
+          6,
+          1,
+          12,
+          2,
+          102,
+          44,
+          0
+        ],
+        [
+          1,
+          5,
+          20,
+          0,
+          18,
+          961,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          19
+        ]
+      ],
+      "classes": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ]
+    },
+    "model_path": "D:\\skin disease final year\\skin_disease_classifier hybrid model\\ham10000_models\\vit"
+  },
+  "hybrid": {
+    "test": {
+      "split": "Hybrid Test Set",
+      "accuracy": 0.872255489021956,
+      "precision_macro": 0.8108140434301021,
+      "recall_macro": 0.7757047563777313,
+      "f1_macro": 0.790224854798117,
+      "classification_report": {
+        "akiec": {
+          "precision": 0.6727272727272727,
+          "recall": 0.7551020408163265,
+          "f1-score": 0.7115384615384616,
+          "support": 49.0
+        },
+        "bcc": {
+          "precision": 0.7710843373493976,
+          "recall": 0.8311688311688312,
+          "f1-score": 0.8,
+          "support": 77.0
+        },
+        "bkl": {
+          "precision": 0.7452229299363057,
+          "recall": 0.7090909090909091,
+          "f1-score": 0.7267080745341615,
+          "support": 165.0
+        },
+        "df": {
+          "precision": 0.8571428571428571,
+          "recall": 0.7058823529411765,
+          "f1-score": 0.7741935483870968,
+          "support": 17.0
+        },
+        "mel": {
+          "precision": 0.7555555555555555,
+          "recall": 0.6107784431137725,
+          "f1-score": 0.6754966887417219,
+          "support": 167.0
+        },
+        "nv": {
+          "precision": 0.9239653512993262,
+          "recall": 0.9542743538767395,
+          "f1-score": 0.9388753056234719,
+          "support": 1006.0
+        },
+        "vasc": {
+          "precision": 0.95,
+          "recall": 0.8636363636363636,
+          "f1-score": 0.9047619047619048,
+          "support": 22.0
+        },
+        "accuracy": 0.872255489021956,
+        "macro avg": {
+          "precision": 0.8108140434301021,
+          "recall": 0.7757047563777313,
+          "f1-score": 0.790224854798117,
+          "support": 1503.0
+        },
+        "weighted avg": {
+          "precision": 0.8692330429376973,
+          "recall": 0.872255489021956,
+          "f1-score": 0.8694309871044205,
+          "support": 1503.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          37,
+          5,
+          3,
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          1,
+          64,
+          5,
+          0,
+          3,
+          4,
+          0
+        ],
+        [
+          9,
+          6,
+          117,
+          0,
+          7,
+          26,
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          12,
+          0,
+          1,
+          0
+        ],
+        [
+          6,
+          1,
+          10,
+          2,
+          102,
+          46,
+          0
+        ],
+        [
+          0,
+          5,
+          21,
+          0,
+          19,
+          960,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          19
+        ]
+      ],
+      "classes": [
+        "akiec",
+        "bcc",
+        "bkl",
+        "df",
+        "mel",
+        "nv",
+        "vasc"
+      ]
+    },
+    "cnn_weight": 0.2,
+    "vit_weight": 0.8
+  }
+}

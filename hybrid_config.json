@@ -1,0 +1,6 @@
+{
+  "cnn_weight": 0.2,
+  "vit_weight": 0.8,
+  "val_accuracy": 0.6302201974183751,
+  "mode": "hybrid"
+}

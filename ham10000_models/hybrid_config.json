@@ -1,0 +1,8 @@
+{
+  "cnn_weight": 0.2,
+  "vit_weight": 0.8,
+  "test_accuracy": 0.872255489021956,
+  "test_f1_macro": 0.790224854798117,
+  "mode": "hybrid",
+  "dataset": "HAM10000"
+}

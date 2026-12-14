@@ -1,0 +1,36 @@
+{
+  "architecture": "efficientnet_b0",
+  "dataset": "HAM10000",
+  "num_classes": 7,
+  "epochs": 3,
+  "best_val_accuracy": 0.8376580172987359,
+  "test_accuracy": 0.8343313373253493,
+  "test_f1_macro": 0.6728954316693327,
+  "train_images": 7009,
+  "val_images": 1503,
+  "test_images": 1503,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.8127892974576488,
+      "train_acc": 0.7296333285775431,
+      "val_loss": 0.5399025279287489,
+      "val_acc": 0.8190286094477711
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5470565724445573,
+      "train_acc": 0.801398202311314,
+      "val_loss": 0.48021277707969834,
+      "val_acc": 0.8210246174318031
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4564035029847742,
+      "train_acc": 0.8323583963475532,
+      "val_loss": 0.44084330687345225,
+      "val_acc": 0.8376580172987359
+    }
+  ],
+  "training_time_sec": 1512.0724737644196
+}
